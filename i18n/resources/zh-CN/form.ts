@@ -1,0 +1,33 @@
+/**
+ * 表单翻译
+ */
+export const form = {
+  'form.required': '此字段为必填项',
+  'form.emailInvalid': '请输入有效的电子邮件',
+  'form.passwordTooShort': '密码必须至少8个字符',
+  'form.passwordMismatch': '密码不匹配',
+  'form.username': '用户名',
+  'form.email': '电子邮件',
+  'form.password': '密码',
+  'form.confirmPassword': '确认密码',
+  'form.firstName': '名字',
+  'form.lastName': '姓氏',
+  'form.phone': '电话',
+  'form.address': '地址',
+  'form.city': '城市',
+  'form.state': '州/省',
+  'form.zipCode': '邮编',
+  'form.country': '国家',
+  'form.company': '公司',
+  'form.department': '部门',
+  'form.position': '职位',
+  'form.bio': '个人简介',
+  'form.avatar': '头像',
+  'form.website': '网站',
+  'form.socialMedia': '社交媒体',
+  'form.preferences': '偏好设置',
+  'form.notifications': '通知',
+  'form.privacy': '隐私',
+  'form.terms': '条款和条件',
+  'form.agreeTerms': '我同意条款和条件',
+};

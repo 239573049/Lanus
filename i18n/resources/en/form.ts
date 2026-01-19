@@ -1,0 +1,33 @@
+/**
+ * Form translations
+ */
+export const form = {
+  'form.required': 'This field is required',
+  'form.emailInvalid': 'Please enter a valid email',
+  'form.passwordTooShort': 'Password must be at least 8 characters',
+  'form.passwordMismatch': 'Passwords do not match',
+  'form.username': 'Username',
+  'form.email': 'Email',
+  'form.password': 'Password',
+  'form.confirmPassword': 'Confirm Password',
+  'form.firstName': 'First Name',
+  'form.lastName': 'Last Name',
+  'form.phone': 'Phone',
+  'form.address': 'Address',
+  'form.city': 'City',
+  'form.state': 'State',
+  'form.zipCode': 'Zip Code',
+  'form.country': 'Country',
+  'form.company': 'Company',
+  'form.department': 'Department',
+  'form.position': 'Position',
+  'form.bio': 'Bio',
+  'form.avatar': 'Avatar',
+  'form.website': 'Website',
+  'form.socialMedia': 'Social Media',
+  'form.preferences': 'Preferences',
+  'form.notifications': 'Notifications',
+  'form.privacy': 'Privacy',
+  'form.terms': 'Terms & Conditions',
+  'form.agreeTerms': 'I agree to the Terms & Conditions',
+};

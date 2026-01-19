@@ -1,0 +1,30 @@
+/**
+ * 错误消息翻译
+ */
+export const errors = {
+  'error.notFound': '未找到',
+  'error.unauthorized': '未授权',
+  'error.forbidden': '禁止访问',
+  'error.badRequest': '请求错误',
+  'error.serverError': '服务器错误',
+  'error.networkError': '网络错误',
+  'error.timeout': '请求超时',
+  'error.invalidInput': '输入无效',
+  'error.fileNotFound': '文件未找到',
+  'error.fileTooLarge': '文件过大',
+  'error.unsupportedFormat': '不支持的格式',
+  'error.operationFailed': '操作失败',
+  'error.tryAgain': '请重试',
+  'error.contactSupport': '请联系支持',
+  'error.pageNotFound': '页面未找到',
+  'error.somethingWentWrong': '出错了',
+  'error.pleaseCheckInput': '请检查您的输入',
+  'error.sessionExpired': '会话已过期',
+  'error.loginRequired': '需要登录',
+  'error.permissionDenied': '权限被拒绝',
+  'error.resourceNotFound': '资源未找到',
+  'error.duplicateEntry': '重复条目',
+  'error.invalidCredentials': '凭证无效',
+  'error.accountLocked': '账户已锁定',
+  'error.emailNotVerified': '电子邮件未验证',
+};

@@ -1,0 +1,30 @@
+/**
+ * Error messages translations
+ */
+export const errors = {
+  'error.notFound': 'Not Found',
+  'error.unauthorized': 'Unauthorized',
+  'error.forbidden': 'Forbidden',
+  'error.badRequest': 'Bad Request',
+  'error.serverError': 'Server Error',
+  'error.networkError': 'Network Error',
+  'error.timeout': 'Request Timeout',
+  'error.invalidInput': 'Invalid Input',
+  'error.fileNotFound': 'File Not Found',
+  'error.fileTooLarge': 'File Too Large',
+  'error.unsupportedFormat': 'Unsupported Format',
+  'error.operationFailed': 'Operation Failed',
+  'error.tryAgain': 'Please try again',
+  'error.contactSupport': 'Please contact support',
+  'error.pageNotFound': 'Page Not Found',
+  'error.somethingWentWrong': 'Something went wrong',
+  'error.pleaseCheckInput': 'Please check your input',
+  'error.sessionExpired': 'Session Expired',
+  'error.loginRequired': 'Login Required',
+  'error.permissionDenied': 'Permission Denied',
+  'error.resourceNotFound': 'Resource Not Found',
+  'error.duplicateEntry': 'Duplicate Entry',
+  'error.invalidCredentials': 'Invalid Credentials',
+  'error.accountLocked': 'Account Locked',
+  'error.emailNotVerified': 'Email Not Verified',
+};
